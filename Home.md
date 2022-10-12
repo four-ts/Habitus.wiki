@@ -15,3 +15,51 @@
 * Include a list of who did what in the project.
 * Aim for no more than 1,000 words plus images. References not included in count. Reference in any style, but be consistent. 
 
+### Promotional / Exhibition Material
+
+
+### The Prototype
+
+
+### Summary
+
+
+### Process
+
+
+### Contributions
+#### Jack Hirst: 
+* A
+* B
+* C
+Example paragraph describing the above in a more succinct fashion.
+
+#### Tony Tran: 
+* A
+* B
+* C
+Example paragraph describing the above in a more succinct fashion.
+
+#### Jennifer Min: 
+* A
+* B
+* C
+Example paragraph describing the above in a more succinct fashion.
+
+#### Michelle Cheng: 
+* A
+* B
+* C
+Example paragraph describing the above in a more succinct fashion.
+
+#### Kim Gao: 
+* A
+* B
+* C
+Example paragraph describing the above in a more succinct fashion.
+
+#### Noah Cotterell: 
+* A
+* B
+* C
+Example paragraph describing the above in a more succinct fashion.
