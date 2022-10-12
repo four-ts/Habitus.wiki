@@ -1,5 +1,4 @@
-# Habitus
-<p> _The Social Approach to Forming Healthy Habits_
+# Habitus | The Social Approach to Forming Healthy Habits<i>
 
 ## Promotional / Exhibition Material
 
