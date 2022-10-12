@@ -44,7 +44,7 @@ Explain why this was a small round for general aesthetics before fast-tracking t
 ### Sprint 3
 #### High-Fidelity Prototype & Functionality
 <p>
-This was a major leap for the team. Going from wireframes to a high-fidelity prototype with functionality involved quite an amount of personal opinion and a trial/error approach; as we simply didn't have the time to sneak in a medium-fidelity prototype for user-testing. This prototype was created on Figma [found here](https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/Design?node-id=27%3A3), with images available in the section above^. User-Testing would be conducted thoroughly on this prototype, to account for the lost input in the process of transitioning from low-fidelity straight to high.
+This was a major leap for the team. Going from wireframes to a high-fidelity prototype with functionality involved quite an amount of personal opinion and a trial/error approach; as we simply didn't have the time to sneak in a medium-fidelity prototype for user-testing. This prototype was created on Figma <a href="https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/Design?node-id=27%3A3" target="_blank">found here</a>, with images available in the section above^. User-Testing would be conducted thoroughly on this prototype, to account for the lost input in the process of transitioning from low-fidelity straight to high.
 
 #### User-Testing on High-Fidelity Prototype 
 <p>
