@@ -28,38 +28,44 @@
 
 
 ## Contributions
-### Jack Hirst: 
+### Jack Hirst
 * A
 * B
 * C
+<p>
 Example paragraph describing the above in a more succinct fashion.
 
-### Tony Tran: 
+### Tony Tran
 * A
 * B
 * C
+<p>
 Example paragraph describing the above in a more succinct fashion.
 
-### Jennifer Min: 
+### Jennifer Min
 * A
 * B
 * C
+<p>
 Example paragraph describing the above in a more succinct fashion.
 
-### Michelle Cheng: 
+### Michelle Cheng
 * A
 * B
 * C
+<p>
 Example paragraph describing the above in a more succinct fashion.
 
-### Kim Gao: 
+### Kim Gao
 * A
 * B
 * C
+<p>
 Example paragraph describing the above in a more succinct fashion.
 
-### Noah Cotterell: 
+### Noah Cotterell
 * A
 * B
 * C
+<p>
 Example paragraph describing the above in a more succinct fashion.
