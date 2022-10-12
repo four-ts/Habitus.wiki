@@ -31,7 +31,45 @@
 
 
 ## Process
+### Sprint 1
+#### Initial Research
+<p>
+Paragraph on this.
 
+#### User Testing
+<p>
+Paragraph on this.
+
+### Sprint 2
+#### Follow-Up Alcoholics Anonymous Research
+<p>
+Paragraph on this.
+
+#### Low-Fidelity Prototype / Wireframes
+<p>
+Paragraph on this.
+
+#### User Testing on Wireframes (Minimal)
+<p>
+Explain why this was a small round for general aesthetics before fast-tracking the high-fidelity prototype.
+
+### Sprint 3
+#### High-Fidelity Prototype & Functionality
+<p>
+Paragraph on this.
+
+#### User-Testing on High-Fidelity Prototype 
+<p>
+Paragraph on this.
+
+### Sprint 4 (Final)
+#### Coded Prototype
+<p>
+Paragraph on this.
+
+#### Exhibit Preparation
+<p>
+Paragraph on this.
 
 ## Contributions
 ### Jack Hirst
