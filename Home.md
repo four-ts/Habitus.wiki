@@ -96,8 +96,10 @@ Example paragraph describing the above in a more succinct fashion.
 Example paragraph describing the above in a more succinct fashion.
 
 ### Noah Cotterell
-* A
-* B
-* C
+* Concept Proposal - Domain/Problem Space
+* Sprint 1 Research
+* Sprint 2 User-Testing
+* Sprint 3 Testing Suite Creation and Contribution
+* Wiki Design & Formatting
 <p>
-Example paragraph describing the above in a more succinct fashion.
+Throughout this project, I was a UX Design figurehead for the most part. I contributed equally to each user-testing activity and all research conducted, sharing my findings and suggesting ways to include these in the project. In Sprint 3 I lead the task of the testing suite (more details found in the section above), and finally formatted and designed this Wiki Page.
