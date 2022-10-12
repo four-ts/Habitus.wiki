@@ -17,6 +17,8 @@
 
 ## Promotional / Exhibition Material
 
+## Summary
+[what is the problem/opportunity space and how did you address it?]
 
 ## The Prototype
 ### Overview
@@ -26,9 +28,6 @@
 ### High-fidelity Prototype
 
 ### Final Proof-of-Concept Prototype
-
-
-## Summary
 
 
 ## Process
