@@ -44,11 +44,11 @@ Explain why this was a small round for general aesthetics before fast-tracking t
 ### Sprint 3
 #### High-Fidelity Prototype & Functionality
 <p>
-This was a major leap for the team. Going from wireframes to a high-fidelity prototype with functionality involved quite an amount of personal opinion and a trial/error approach; as we simply didn't have the time to sneak in a medium-fidelity prototype for user-testing. This prototype was created on Figma <a href="https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/Design?node-id=27%3A3" target="_blank">found here</a>, with images available in the section above^. User-Testing would be conducted thoroughly on this prototype, to account for the lost input in the process of transitioning from low-fidelity straight to high.
+This was a major leap for the team. Going from wireframes to a high-fidelity prototype with functionality involved quite an amount of personal opinion and a trial/error approach; as we simply didn't have the time to sneak in a medium-fidelity prototype for user-testing. This prototype was created on Figma <a href="https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/Design?node-id=27%3A3" target="_blank">(found here)</a>, with images available in the section above^. User-Testing would be conducted thoroughly on this prototype, to account for the lost input in the process of transitioning from low-fidelity straight to high.
 
 #### User-Testing on High-Fidelity Prototype 
 <p>
-Paragraph on this.
+User-Testing came in the form of a Testing Suite. This suite can be <a href="https://docs.google.com/document/d/1mR1-29KtohzzLLMEYNDUg8oxjWKhXO2GkddDF5-_ipY/edit?usp=sharing" target="_blank">found here</a>. To summarise the approach, five users were put through three separate activities including interviews, observations, and co-design workshops; the outcome of this approach allowed for direct and actionable feedback to be given. This feedback could then be directly implemented into the final project in an efficient manner, with little to no discussion or follow-up user-testing and/or research. The approach for this was to structure the testing in such a way that users had to give detailed and relevant feedback on the design's functionality and aesthetic.
 
 ### Sprint 4 (Final)
 #### Coded Prototype
