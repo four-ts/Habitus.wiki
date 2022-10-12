@@ -48,16 +48,20 @@ This was a major leap for the team. Going from wireframes to a high-fidelity pro
 
 #### User-Testing on High-Fidelity Prototype 
 <p>
-User-Testing came in the form of a Testing Suite. This suite can be <a href="https://docs.google.com/document/d/1mR1-29KtohzzLLMEYNDUg8oxjWKhXO2GkddDF5-_ipY/edit?usp=sharing" target="_blank">found here</a>. To summarise the approach, five users were put through three separate activities including interviews, observations, and co-design workshops; the outcome of this approach allowed for direct and actionable feedback to be given. This feedback could then be directly implemented into the final project in an efficient manner, with little to no discussion or follow-up user-testing and/or research. The approach for this was to structure the testing in such a way that users had to give detailed and relevant feedback on the design's functionality and aesthetic.
+User-Testing came in the form of a Testing Suite. This suite can be <a href="https://docs.google.com/document/d/1mR1-29KtohzzLLMEYNDUg8oxjWKhXO2GkddDF5-_ipY/edit?usp=sharing" target="_blank">found here</a>. To summarise the approach, five users were put through three separate activities including interviews, observations, and co-design workshops; the outcome of this approach allowed for direct and actionable feedback to be given. This feedback could then be directly implemented into the final project in an efficient manner, with little to no discussion or follow-up user-testing and/or research. The approach for this was to structure the testing in such a way that users had to give detailed and relevant feedback on the design's functionality and aesthetic. A quote from this approach can be seen below in more detail:
+<p>
+
+> Round 2 will include a more evaluation-based approach to our current, in-development prototype. This will include three activities, all surrounding a user’s experience using our application/ system  - all of which resulting in detailed, formal, and actionable feedback to be implemented into our design process for the final exhibition. These activities will include Interviews with target users, observations of their use-patterns when put through certain tasks, as well as a co-design workshop to gather raw-data for suggested usability patterns. This information will be detailed below with instructions, to be completed by the three members of our design team. The due date for this work must be no later than Wednesday the 12th of October (week 11 Wednesday), so the feedback may be worked into our final solution. The aim of these activities is to gather feedback that can directly influence our final project in these final stages between high-fidelity prototype and final product. 
+
 
 ### Sprint 4 (Final)
 #### Coded Prototype
 <p>
-Paragraph on this.
+The team was aware of the brief's requirements of this being a <i>prototype</i>, that being said the team was also well ware that Habitus was an application that would only really <b>work</b> if it was mostly functional. This being the case, coding the final 'prototype' was more like coding a polished and published application - it took a while and we didn't cut any corners. This was done primarily by Kim and Tony, as they were the most confident with the timeframe and workflow requirements. A detailed approach on how to access this prototype can be found in the readme file <a href="https://github.com/four-ts/Habitus/blob/main/README.md">here</a>.
 
 #### Exhibit Preparation
 <p>
-Paragraph on this.
+The team, having acknowledged the 5 minute allowance to present, demo, and explain our prototype to the tutors unanimously decided to keep things relatively simple. This being said, a presentation (with slides), as well as a poster were still deemed as necessary additions for the team's presentation of our prototype. These materials can be seen in the section above^. This responsibility was claimed by Tony, as he had plans for the presentation and pitch.
 
 ## Contributions
 ### Jack Hirst
