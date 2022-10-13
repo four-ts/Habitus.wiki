@@ -21,7 +21,7 @@ This prototype focused on establishing the key features of the app and determini
 
 _[add image]_
 
-**This prototype can be found and viewed [here](https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=25%3A2).**
+**This prototype can be viewed [here](https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=25%3A2).**
 
 ### High-fidelity Prototype
 The prototype was re-designed to present a high-fidelity mockup of the Habitus app. This interactive prototype aimed to showcase some basic level intended functionality and the visual design and aesthetic of the app. The design process implemented to produce the high-fidelity prototype is detailed here.[add link to page section]
