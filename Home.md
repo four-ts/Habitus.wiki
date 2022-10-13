@@ -104,11 +104,13 @@ Example paragraph describing the above in a more succinct fashion.
 Example paragraph describing the above in a more succinct fashion.
 
 ### Jennifer Min
-* A
-* B
-* C
+* Domain & Problem Space Research
+* Sprint 1 Research & Interviews
+* Sprint 2 Additional Research & Prototype Testing
+* Sprint 3 User Testing
+* Wiki Documentation
 <p>
-Example paragraph describing the above in a more succinct fashion.
+My roles included research surrounding the problem space and user testing throughout the different stages of the project. I conducted preliminary research surrounding current habit tracking techniques, applications, and collaborative methods, and further research regarding AA sponsorships and the role it has for our team's app. I also conducted multiple interviews throughout each sprint to gather data and draw relevant insights, which helped shape the design and development of our prototype product.
 
 ### Michelle Cheng
 * A
