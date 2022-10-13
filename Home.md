@@ -30,7 +30,7 @@ The prototype was re-designed to present a high-fidelity mockup of the Habitus a
 _[add images]_
 
 **Style Guide:**
-_[add image]_
+![Habitus app hig-fidelity prototype style guide](https://media.discordapp.net/attachments/1029966105269260321/1029966880255004722/Style_Guide.png)
 
 **The full high-fidelity prototype can be viewed [here](https://www.figma.com/proto/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=93%3A37&scaling=scale-down&page-id=27%3A3&starting-point-node-id=93%3A37).**
 
