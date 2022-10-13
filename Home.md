@@ -27,11 +27,16 @@ This prototype focused on establishing the key features of the app and determini
 The prototype was re-designed to present a high-fidelity mockup of the Habitus app. This interactive prototype aimed to showcase some basic level intended functionality and the visual design and aesthetic of the app. The design process implemented to produce the high-fidelity prototype is detailed here.[add link to page section]
 
 **Some key prototype screens:**
-_[add images]_
+<br>
+| | | |
+| :---: | :---: | :---: |
+| image | image | image |
+| image | image | image |
+| image | image | image |
 
 **Style Guide:**
 <br>
-![Habitus app hig-fidelity prototype style guide](https://media.discordapp.net/attachments/1029966105269260321/1029966880255004722/Style_Guide.png)
+![Habitus app style guide](https://media.discordapp.net/attachments/1029966105269260321/1029966880255004722/Style_Guide.png)
 
 **The full high-fidelity prototype can be viewed [here](https://www.figma.com/proto/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=93%3A37&scaling=scale-down&page-id=27%3A3&starting-point-node-id=93%3A37).**
 
