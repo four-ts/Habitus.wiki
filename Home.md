@@ -19,7 +19,7 @@ Throughout the lifecycle of the project, three main prototypes were developed to
 ### Low-fidelity Prototype
 This prototype focused on establishing the key features of the app and determining the potential layout, screens and flow of the application. Thus, design elements, such as colour schemes and other visual aesthetics were less considered in this prototype phase. The design process implemented to produce the low-fidelity prototype is detailed here[add link to page section].
 
-_[add image]_
+![Image showing all low-fidelity prototype screens](https://discord.com/channels/@me/1029963499880845344/1029963782149120081)
 
 **This prototype can be viewed [here](https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=25%3A2).**
 
