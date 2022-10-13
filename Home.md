@@ -10,10 +10,31 @@
 
 ## The Prototype
 ### Overview
+Throughout the lifecycle of the project, three main prototypes were developed to produce the habit formation and tracking concept application, Habitus. These are detailed below.
+
+**Software Used:**
+_Figma_ was used to create the low- and high-fidelity prototypes.
+_React Native_ was used to program the proof-of-concept final prototype.
 
 ### Low-fidelity Prototype
+This prototype focused on establishing the key features of the app and determining the potential layout, screens and flow of the application. Thus, design elements, such as colour schemes and other visual aesthetics were less considered in this prototype phase.
+
+_[add image]_
+
+The design process implemented to produce the low-fidelity prototype is detailed here[add link to page section].
+
+This prototype can be found and viewed [here](https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=25%3A2).
 
 ### High-fidelity Prototype
+The prototype was re-designed to present a high-fidelity mockup of the Habitus app. This interactive prototype aimed to showcase some basic level intended functionality and the visual design and aesthetic of the app. The design process implemented to produce the high-fidelity prototype is detailed here.[add link to page section]
+
+**Some key prototype screens:**
+_[add images]_
+
+**Style Guide:**
+_[add image]_
+
+The full high-fidelity prototype can be viewed [here](https://www.figma.com/proto/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=93%3A37&scaling=scale-down&page-id=27%3A3&starting-point-node-id=93%3A37).
 
 ### Final Proof-of-Concept Prototype
 
