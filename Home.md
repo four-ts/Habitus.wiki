@@ -30,9 +30,9 @@ The prototype was re-designed to present a high-fidelity mockup of the Habitus a
 <br>
 | | | |
 | :---: | :---: | :---: |
-| image | image | image |
-| image | image | image |
-| image | image | image |
+| <img width="75%" alt="Habitus app login page" src="https://media.discordapp.net/attachments/1029966105269260321/1029968291210477618/Sign_In.png"> <br> Login page | <img width="75%"  alt="Habitus app user feed page" src="https://media.discordapp.net/attachments/1029966105269260321/1029968396378456106/Default_page.png"> <br> User Feed Page | <img width="75%" alt="Habitus app friends goals page" src="https://media.discordapp.net/attachments/1029966105269260321/1029972592095924254/Friends.png"> <br> Friends Goals Page |
+| <img width="75%" alt="Habitus app direct message feature" src="https://media.discordapp.net/attachments/1029966105269260321/1029968636938555455/Encouragement__friends_goal.png"> <br> Direct Message Feature | <img width="75%" alt="Habitus app friend pairing page" src="https://media.discordapp.net/attachments/1029966105269260321/1029968671570927626/Friend_pairing.png"> <br> Friend Pariring Page | <img width="75%" alt="Habitus app create a goal page" src="https://media.discordapp.net/attachments/1029966105269260321/1029968734611324958/Create_a_goal.png"> <br> Create a Goal Page |
+| <img width="75%" alt="Habitus app add a milestone page" src="https://media.discordapp.net/attachments/1029966105269260321/1029968764596408361/Add_Milestone.png"> <br> Add a Milestone Page | <img width="75%" alt="Habitus app goal page" src="https://media.discordapp.net/attachments/1029966105269260321/1029968844338495581/Goal_Page.png"> <br> Goal Page | <img width="75%" alt="Habitus app post a photo page" src="https://media.discordapp.net/attachments/1029966105269260321/1029968882875777054/Post_a_photo.png"> <br> Post a Photo Page |
 
 **Style Guide:**
 <br>
