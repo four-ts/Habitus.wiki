@@ -13,8 +13,8 @@
 Throughout the lifecycle of the project, three main prototypes were developed to produce the habit formation and tracking concept application, Habitus. These are detailed below.
 
 **Software Used:**
-_Figma_ was used to create the low- and high-fidelity prototypes.
-_React Native_ was used to program the proof-of-concept final prototype.
+* _Figma_ was used to create the low- and high-fidelity prototypes
+* _React Native_ was used to program the proof-of-concept final prototype
 
 ### Low-fidelity Prototype
 This prototype focused on establishing the key features of the app and determining the potential layout, screens and flow of the application. Thus, design elements, such as colour schemes and other visual aesthetics were less considered in this prototype phase.
