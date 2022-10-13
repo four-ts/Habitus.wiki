@@ -110,7 +110,7 @@ Example paragraph describing the above in a more succinct fashion.
 * Sprint 3 User Testing
 * Wiki Documentation
 <p>
-My roles included research surrounding the problem space and user testing throughout the different stages of the project. I conducted preliminary research surrounding current habit tracking techniques, applications, and collaborative methods, and further research regarding AA sponsorships and the role it has for our team's app. I also conducted multiple interviews throughout each sprint to gather data and draw relevant insights, which helped shape the design and development of our prototype product.
+My roles included research surrounding the problem space and user testing throughout the different stages of the project. I conducted preliminary research surrounding current habit tracking techniques, applications, and collaborative methods, and further research regarding AA sponsorships and the role it has for our team's app. I also conducted multiple interviews throughout each sprint to gather data and draw relevant insights, which helped shape the design and development of our final prototype.
 
 ### Michelle Cheng
 * A
