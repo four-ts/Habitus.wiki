@@ -60,7 +60,7 @@ Paragraph on this.
 
 #### Low-Fidelity Prototype / Wireframes
 <p>
-Planning was done prior to creating the low-fidelity prototype, in order to establish potential designs, features, styles, structure, etc., for the app. Keeping the design considerations from the domain research in mind, this was done first by creating a mood-board, which highlighted some potential features inspired by existing apps and designs. We then created a user interaction flow to help with structuring the app. Once planning was done, we designed a low-fidelity prototype, as seen [here](https://github.com/four-ts/Habitus/wiki#low-fidelity-prototype), which focused mostly on establishing key app features and layout.
+Planning was done prior to creating the low-fidelity prototype, in order to establish potential designs, features, styles, structure, etc., for the app. Keeping the design considerations from the domain research in mind, this was done first by creating a mood-board, which highlighted some potential features inspired by existing apps and designs. We then created a user interaction flow to help with structuring the app. Once planning was done, we designed a <a href=https://github.com/four-ts/Habitus/wiki#low-fidelity-prototype>low-fidelity prototype</a>, which focused mostly on establishing key app features and layout.
 
 #### User Testing on Wireframes (Minimal)
 <p>
@@ -69,7 +69,7 @@ Explain why this was a small round for general features before fast-tracking the
 ### Sprint 3
 #### High-Fidelity Prototype & Functionality
 <p>
-Going from wireframes to a [high-fidelity prototype](https://github.com/four-ts/Habitus/wiki#high-fidelity-prototype) with functionality was a major leap for the team, involving much trial and error, as we lacked time for a medium-fidelity prototype. Thus, user-testing would be conducted thoroughly on this prototype, to account for the lost input in the process of transitioning from low-fidelity straight to high. As evident in the design, significant changes were made following further research and feedback. The app was redesigned to create a more socially-driven experience for forming and keeping habits, such as removing data-focused motivators, and instead utilising peer accountability as a motivator. This is facilitated through users pairing with friends to complete goals, and posting progress updates for one another rather than for themselves. 
+Going from wireframes to a <a href="https://github.com/four-ts/Habitus/wiki#high-fidelity-prototype">high-fidelity prototype</a> with functionality was a major leap for the team, involving much trial and error, as we lacked time for a medium-fidelity prototype. Thus, user-testing would be conducted thoroughly on this prototype, to account for the lost input in the process of transitioning from low-fidelity straight to high. As evident in the design, significant changes were made following further research and feedback. The app was redesigned to create a more socially-driven experience for forming and keeping habits, such as removing data-focused motivators, and instead utilising peer accountability as a motivator. This is facilitated through users pairing with friends to complete goals, and posting progress updates for one another rather than for themselves. 
 
 #### User-Testing on High-Fidelity Prototype 
 <p>
