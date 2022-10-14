@@ -21,7 +21,7 @@ This prototype focused on establishing the key features of the app and determini
 
 ![Image showing all low-fidelity prototype screens](https://media.discordapp.net/attachments/1029966105269260321/1029966194335285268/Low-fi_screenshot.png?width=1120&height=1071)
 
-**This prototype can be viewed [here](https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=25%3A2).**
+**This prototype can be viewed <a href="https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=25%3A2" target="_blank">here</a>.**
 
 ### High-fidelity Prototype
 The prototype was re-designed to present a high-fidelity mockup of the Habitus app. This interactive prototype aimed to showcase some basic level intended functionality and the visual design and aesthetic of the app. The design process implemented to produce the high-fidelity prototype is detailed [here](https://github.com/four-ts/Habitus/wiki#high-fidelity-prototype--functionality).
@@ -38,7 +38,7 @@ The prototype was re-designed to present a high-fidelity mockup of the Habitus a
 <br>
 ![Habitus app style guide](https://media.discordapp.net/attachments/1029966105269260321/1029966880255004722/Style_Guide.png)
 
-**The full high-fidelity prototype can be viewed [here](https://www.figma.com/proto/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=93%3A37&scaling=scale-down&page-id=27%3A3&starting-point-node-id=93%3A37).**
+**The full high-fidelity prototype can be viewed <a href="https://www.figma.com/proto/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=93%3A37&scaling=scale-down&page-id=27%3A3&starting-point-node-id=93%3A37" target="_blank">here</a>.**
 
 ### Final Proof-of-Concept Prototype
 
