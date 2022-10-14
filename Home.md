@@ -60,16 +60,16 @@ Paragraph on this.
 
 #### Low-Fidelity Prototype / Wireframes
 <p>
-Paragraph on this.
+Planning was done prior to creating the low-fidelity prototype, in order to establish potential designs, features, styles, structure, etc., for the app. Keeping the design considerations from the domain research in mind, this was done first by creating a mood-board, which highlighted some potential features inspired by existing apps and designs. We then created a user interaction flow to help with structuring the app. Once planning was done, we designed a low-fidelity prototype, as seen here[link to low-fi prototype section], which focused mostly on establishing key app features and layout.
 
 #### User Testing on Wireframes (Minimal)
 <p>
-Explain why this was a small round for general aesthetics before fast-tracking the high-fidelity prototype.
+Explain why this was a small round for general features before fast-tracking the high-fidelity prototype.
 
 ### Sprint 3
 #### High-Fidelity Prototype & Functionality
 <p>
-This was a major leap for the team. Going from wireframes to a high-fidelity prototype with functionality involved quite an amount of personal opinion and a trial/error approach; as we simply didn't have the time to sneak in a medium-fidelity prototype for user-testing. This prototype was created on Figma <a href="https://www.figma.com/file/AOUvquQmIBG10mJCMCqYlb/Design?node-id=27%3A3" target="_blank">(found here)</a>, with images available in the section above^. User-Testing would be conducted thoroughly on this prototype, to account for the lost input in the process of transitioning from low-fidelity straight to high.
+Going from wireframes to a high-fidelity prototype (as seen here[link to page section]) with functionality was a major leap for the team, involving much trial and error, as we lacked time for a medium-fidelity prototype. Thus, user-testing would be conducted thoroughly on this prototype, to account for the lost input in the process of transitioning from low-fidelity straight to high. As evident in the design, significant changes were made following further research and feedback. The app was redesigned to create a more socially-driven experience for forming and keeping habits, such as removing data-focused motivators, and instead utilising peer accountability as a motivator. This is facilitated through users pairing with friends to complete goals, and posting progress updates for one another rather than for themselves. 
 
 #### User-Testing on High-Fidelity Prototype 
 <p>
@@ -113,11 +113,12 @@ Example paragraph describing the above in a more succinct fashion.
 My roles included research surrounding the problem space and user testing throughout the different stages of the project. I conducted preliminary research surrounding current habit tracking techniques, applications, and collaborative methods, and further research regarding AA sponsorships and the role it has for our team's app. I also conducted multiple interviews throughout each sprint to gather data and draw relevant insights, which helped shape the design and development of our final prototype.
 
 ### Michelle Cheng
-* A
-* B
-* C
+* Sprint 1 User Testing — Interviews
+* Sprint 2 App Planning & Designing Low-Fidelity Prototype 
+* Sprint 3 Designing High-Fidelity Prototype
+* Sprint 4 Wiki Documentation - Prototypes & corresponding design processes
 <p>
-Example paragraph describing the above in a more succinct fashion.
+My project contributions focused heavily on designing the UX/UI of our application. Towards the early stages, I contributed towards initial user interviews and the planning for app features, styles, the interaction flow, and the app structure and layout. This was followed by working on the low-fidelity and high-fidelity prototypes, where I was involved with designing app pages, and later implementing the interactions to demonstrate some intended functionalities (for high-fidelity). 
 
 ### Kim Gao
 * A
