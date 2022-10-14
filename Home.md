@@ -17,7 +17,7 @@ Throughout the lifecycle of the project, three main prototypes were developed to
 * _React Native_ was used to program the proof-of-concept final prototype
 
 ### Low-fidelity Prototype
-This prototype focused on establishing the key features of the app and determining the potential layout, screens and flow of the application. Thus, design elements, such as colour schemes and other visual aesthetics were less considered in this prototype phase. The design process implemented to produce the low-fidelity prototype is detailed here[add link to page section].
+This prototype focused on establishing the key features of the app and determining the potential layout, screens and flow of the application. Thus, design elements, such as colour schemes and other visual aesthetics were less considered in this prototype phase. The design process implemented to produce the low-fidelity prototype is detailed [here](https://github.com/four-ts/Habitus/wiki#low-fidelity-prototype--wireframes).
 
 ![Image showing all low-fidelity prototype screens](https://media.discordapp.net/attachments/1029966105269260321/1029966194335285268/Low-fi_screenshot.png?width=1120&height=1071)
 
