@@ -60,7 +60,7 @@ Paragraph on this.
 
 #### Low-Fidelity Prototype / Wireframes
 <p>
-Planning was done prior to creating the low-fidelity prototype, in order to establish potential designs, features, styles, structure, etc., for the app. Keeping the design considerations from the domain research in mind, this was done first by creating a mood-board, which highlighted some potential features inspired by existing apps and designs. We then created a user interaction flow to help with structuring the app. Once planning was done, we designed a low-fidelity prototype (as seen [here](https://github.com/four-ts/Habitus/wiki#low-fidelity-prototype)) which focused mostly on establishing key app features and layout.
+Planning was done prior to creating the low-fidelity prototype, in order to establish potential designs, features, styles, structure, etc., for the app. Keeping the design considerations from the domain research in mind, this was done first by creating a mood-board, which highlighted some potential features inspired by existing apps and designs. We then created a user interaction flow to help with structuring the app. Once planning was done, we designed a low-fidelity prototype, as seen [here](https://github.com/four-ts/Habitus/wiki#low-fidelity-prototype), which focused mostly on establishing key app features and layout.
 
 #### User Testing on Wireframes (Minimal)
 <p>
