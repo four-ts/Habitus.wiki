@@ -118,7 +118,7 @@ My roles included research surrounding the problem space and user testing throug
 * Sprint 3 Designing High-Fidelity Prototype
 * Sprint 4 Wiki Documentation - Prototypes & corresponding design processes
 <p>
-My project contributions focused heavily on designing the UX/UI of our application. Towards the early stages, I contributed towards initial user interviews and the planning for app features, styles, the interaction flow, and the app structure and layout. This was followed by working on the low-fidelity and high-fidelity prototypes, where I was involved with designing app pages, and later implementing the interactions to demonstrate some intended functionalities (for high-fidelity). 
+My project contributions focused heavily on designing the UX/UI of our application. In the early stages, I contributed towards initial user interviews and the planning for app features, styles, the interaction flow, and the app structure and layout. This was followed by working on both the low-fidelity and high-fidelity prototypes, where I was involved with designing app pages, and later implementing the interactions to demonstrate some intended functionalities for the high-fidelity prototype. 
 
 ### Kim Gao
 * A
