@@ -56,15 +56,15 @@ Four first-stage interviews were conducted to gain a deeper understanding surrou
 ### Sprint 2
 #### Follow-Up Alcoholics Anonymous Research
 <p>
-Paragraph on this.
+Alcoholics Anonymous, or AA, is widely considered and research proven to be one of the most successful forms of social behaviour change in the world, and as such, it was a strong avenue to look to for inspiration for Habitus. On a conceptual level, an adaptation to incorporate the sponsorship model of AA would create for users an emotional compellence to interact with Habitus, as their own progress would be tied to another person, as the act of partnering up with a fitness buddy allows both parties to take accountability by encouraging and strengthening another person's willingness to improve and maintain better habits, and being encouraged in return.
 
 #### Low-Fidelity Prototype / Wireframes
 <p>
-Planning was done prior to creating the low-fidelity prototype, in order to establish potential designs, features, styles, structure, etc., for the app. Keeping the design considerations from the domain research in mind, this was done first by creating a mood-board, which highlighted some potential features inspired by existing apps and designs. We then created a user interaction flow to help with structuring the app. Once planning was done, we designed a <a href=https://github.com/four-ts/Habitus/wiki#low-fidelity-prototype>low-fidelity prototype</a>, which focused mostly on establishing key app features and layout.
+Planning was done prior to creating the low-fidelity prototype, in order to establish potential designs, features, styles, structure, etc., for the app. Keeping the design considerations from the domain research in mind, this was done first by creating a mood-board, which highlighted some potential features inspired by existing apps and designs. We then created a user interaction flow to help with structuring the app. Once planning was done, we designed a low-fidelity prototype, which focused mostly on establishing key app features and layout.
 
 #### User Testing on Wireframes (Minimal)
 <p>
-Explain why this was a small round for general features before fast-tracking the high-fidelity prototype.
+With the conceptual focus of the Habitus design shifting to accommodate the thinking and research that showed the value of the AA style of social interaction, it was important to quantify with potential users at what point they felt this social aspect to be too invasive, or too secluded. For this purpose, a wireframe was made with intent to align more closely with more traditional habit tracking apps, and in groups of two, users who performed testing had the ‘sponsor’ explained to them and integrated into the testing experience. This yielded positive feedback in regards to the inclusion of the sponsor based social aspects, yet the limits at which users felt discomfort with the wireframe in terms of either too invasive, or not social enough were highly subjective, providing a muddied result.  
 
 ### Sprint 3
 #### High-Fidelity Prototype & Functionality
