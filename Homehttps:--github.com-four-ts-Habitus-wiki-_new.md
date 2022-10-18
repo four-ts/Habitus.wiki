@@ -3,7 +3,7 @@
 ## Promotional / Exhibition Material
 ![](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/311019455_409874961333812_1145747326713869198_n.png?_nc_cat=111&ccb=1-7&_nc_sid=ae9488&_nc_ohc=Yln8zO0iXrQAX9-3C77&_nc_ht=scontent-syd2-1.xx&oh=03_AdQ6x9t399QbH7Dj9tY-6KWjbVMw6VUaB8v112gQF_-FVA&oe=63766DD6)
 
-https://studio.youtube.com/video/_eWGLOpe7mw/edit
+https://youtu.be/_eWGLOpe7mw
 ## Summary
 <div style="text-align: justify">The domain of Habit Training through the use of Social and Mobile Computing, is well trodden territory. Phone applications, YouTube videos, self help audio books. Yet despite years of creation of solutions within the space, there remains continued development of these Habit Training helpers.</div>
 <p>
