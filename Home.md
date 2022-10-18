@@ -41,7 +41,7 @@ The prototype was re-designed to present a high-fidelity mockup of the Habitus a
 **The full high-fidelity prototype can be viewed <a href="https://www.figma.com/proto/AOUvquQmIBG10mJCMCqYlb/(-͡°-͜ʖ-͡°)-Design?node-id=93%3A37&scaling=scale-down&page-id=27%3A3&starting-point-node-id=93%3A37" target="_blank">here</a>.**
 
 ### Final Proof-of-Concept Prototype
-
+This proof-of-concept final prototype was developed using React Native to provide a more interactive version of our application, and start the development of the actual app. Being a “proof-of-concept”, it is not fully functional, however, demonstrates some core components of the application, such as authentication, and most significantly, interactions with creating and seeing goals.
 
 ## Process
 ### Sprint 1
