@@ -104,11 +104,12 @@ Over the length of this course, my primary contributions have been in the areas 
 
 
 ### Tony Tran
-* A
-* B
-* C
+* Concept/domain refinement
+* Sprint 1 Domain research and ideation
+* Sprint 2 UI design + project plan
+* Sprint 3 Pitch preparation
 <p>
-Example paragraph describing the above in a more succinct fashion.
+My role in the team primarily included project refinement and ideation. Throughout the sprints, I facilitated workshops to discuss and elaborate on what the program should look like and how it should function. I also contributed to making additional screens for the UI mockups and the pitch poster + video.
 
 ### Jennifer Min
 * Domain & Problem Space Research
