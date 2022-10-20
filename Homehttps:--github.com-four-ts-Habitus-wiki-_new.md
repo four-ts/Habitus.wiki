@@ -93,11 +93,15 @@ The team, having acknowledged the 5 minute allowance to present, demo, and expla
 
 ## Contributions
 ### Jack Hirst
-* A
-* B
-* C
-<p>
-Example paragraph describing the above in a more succinct fashion.
+Domain and Problem Space Research
+Concept Development
+Sprint 1 Research
+Sprint 2 User Testing
+Sprint 3 Research
+Documentation and Wiki Write-Ups
+
+Over the length of this course, my primary contributions have been in the areas of research as well as conceptual expansion. I contributed to other areas as well, such as user interviews, some visual work for the High Fidelity Prototype, and support work for UX/UI design
+
 
 ### Tony Tran
 * A
