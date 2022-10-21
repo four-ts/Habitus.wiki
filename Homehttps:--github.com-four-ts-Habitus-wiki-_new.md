@@ -129,11 +129,13 @@ My roles included research surrounding the problem space and user testing throug
 My project contributions focused heavily on designing the UX/UI of our application. In the early stages, I contributed towards initial user interviews and the planning for app features, styles, the interaction flow, and the app structure and layout. This was followed by working on both the low-fidelity and high-fidelity prototypes, where I was involved with designing app pages, and later implementing the interactions to demonstrate some intended functionalities for the high-fidelity prototype. 
 
 ### Kim Gao
-* A
-* B
-* C
+* Sprint 1 User Testing — Interviews
+* Sprint 2 Co-facilitating and overseeing the design process 
+* Sprint 3 Developing the Low and High-Fidelity Prototypes
+* Sprint 4 Coding of the application 
 <p>
-Example paragraph describing the above in a more succinct fashion.
+My contribution was focusing more on the development side of the project. At the start of the project, I helped out with a bit of user research by interviewing and analysing the information to help in the initial phase of our design process. From there I helped plan, develop and create the low-fidelity prototypes on Figma. After more user research by my other teammates, we refined our concepts into a high-fidelity prototype. After the high-fidelity prototype was finalised, I coded up an initial run of our project as an app using react native and firebase as my tech stack.
+<p>
 
 ### Noah Cotterell
 * Concept Proposal - Domain/Problem Space
